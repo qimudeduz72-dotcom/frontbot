@@ -12,9 +12,26 @@ RUN apk add --no-cache \
 
 WORKDIR /app
 COPY package*.json ./
+
+# Устанавливаем ВСЕ зависимости для сборки
 RUN npm ci
+
 COPY . .
+
+# Собираем TypeScript
 RUN npm run build
+
+# ===== Продакшн-зависимости =====
+FROM node:20-alpine AS deps
+
+RUN apk add --no-cache \
+    python3 \
+    make \
+    g++ \
+    && ln -sf python3 /usr/bin/python
+
+WORKDIR /app
+COPY package*.json ./
 
 # Устанавливаем только продакшн-зависимости
 RUN npm ci --omit=dev
@@ -27,15 +44,15 @@ WORKDIR /app
 # Копируем package.json для документации
 COPY package*.json ./
 
-# Копируем уже собранные node_modules из builder
-COPY --from=builder /app/node_modules ./node_modules
+# Копируем ТОЛЬКО продакшн node_modules
+COPY --from=deps /app/node_modules ./node_modules
 
-# копируем скомпилированный код и нужные директории
+# Копируем скомпилированный код и нужные директории
 COPY --from=builder /app/dist ./dist
 COPY --from=builder /app/views ./views
 COPY --from=builder /app/public ./public
 
-# создаём директории для runtime
+# Создаём директории для runtime
 RUN mkdir -p /app/uploads /app/data
 
 EXPOSE 3000
