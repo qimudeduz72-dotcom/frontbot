@@ -7,8 +7,11 @@ RUN apk add --no-cache \
     make \
     g++ \
     bash \
-    git
-    
+    git \
+    && python3 -m ensurepip \
+    && pip3 install --no-cache --upgrade pip \
+    && ln -sf python3 /usr/bin/python
+
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
