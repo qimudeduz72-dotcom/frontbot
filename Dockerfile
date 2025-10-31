@@ -1,14 +1,14 @@
 # ===== Сборка TypeScript =====
 FROM node:20-alpine AS builder
 
-RUN apt-get update && apt-get install -y \
+RUN apk add --no-cache \
     python3 \
-    python3-pip \
-    build-essential \
+    python3-dev \
     make \
     g++ \
-    && rm -rf /var/lib/apt/lists/*
-
+    bash \
+    git
+    
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
