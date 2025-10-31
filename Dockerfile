@@ -1,13 +1,16 @@
 # ===== Сборка TypeScript =====
-FROM node:20-alpine AS builder
+FROM node:20 AS builder
 
-RUN apk add --no-cache \
+# Устанавливаем инструменты сборки
+RUN apt-get update && apt-get install -y \
     python3 \
-    python3-dev \
+    python3-pip \
+    build-essential \
     make \
     g++ \
-    bash \
     git \
+    bash \
+    && rm -rf /var/lib/apt/lists/* \
     && ln -sf python3 /usr/bin/python
 
 WORKDIR /app
@@ -22,12 +25,14 @@ COPY . .
 RUN npm run build
 
 # ===== Продакшн-зависимости =====
-FROM node:20-alpine AS deps
+FROM node:20 AS deps
 
-RUN apk add --no-cache \
+RUN apt-get update && apt-get install -y \
     python3 \
+    build-essential \
     make \
     g++ \
+    && rm -rf /var/lib/apt/lists/* \
     && ln -sf python3 /usr/bin/python
 
 WORKDIR /app
@@ -37,7 +42,7 @@ COPY package*.json ./
 RUN npm ci --omit=dev
 
 # ===== Продукционный контейнер =====
-FROM node:20-alpine
+FROM node:20
 
 WORKDIR /app
 

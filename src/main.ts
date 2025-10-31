@@ -15,9 +15,7 @@ async function bootstrap() {
   });
   app.useStaticAssets(join(__dirname, '..', 'public')); // папка, где лежит socket.js
   app.use('/chat', express.static(join(__dirname, '..', 'views', 'chat', 'dist')));
-  app.useStaticAssets(join(__dirname, '..', 'chat/dist'), {
-  prefix: '/chat/'
-  });
+
 
   await app.listen(3000);
 }
