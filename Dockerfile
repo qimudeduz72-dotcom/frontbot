@@ -18,7 +18,6 @@ RUN npm ci --omit=dev
 COPY --from=builder /app/dist ./dist
 COPY --from=builder /app/views ./views
 COPY --from=builder /app/public ./public
-COPY --from=builder /app/chat ./chat
 
 # создаём директории для runtime
 RUN mkdir -p /app/uploads /app/data
