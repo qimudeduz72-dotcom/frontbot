@@ -8,8 +8,6 @@ RUN apk add --no-cache \
     g++ \
     bash \
     git \
-    && python3 -m ensurepip \
-    && pip3 install --no-cache --upgrade pip \
     && ln -sf python3 /usr/bin/python
 
 WORKDIR /app
