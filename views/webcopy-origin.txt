@@ -1,0 +1,80 @@
+Uri: https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\ajax\libs\jquery\2.2.0\jquery.min.js
+Content Type: text/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\css2
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap);a{font-size: 15px !important}
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\css2-1
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.ttf
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.ttf
+Content Type: font/ttf
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/gen/operator-img.png
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\gen\operator-img.png
+Content Type: image/png
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/android.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\android.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/apple.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\apple.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/arrow-right.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\arrow-right.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/facebook.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\facebook.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/favicon.png
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\favicon.png
+Content Type: image/png
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/grey-short.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\grey-short.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/instagram.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\instagram.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/market.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\market.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/mastercard.png
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\mastercard.png
+Content Type: image/png
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/pin.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\pin.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/styles.css
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\styles.css
+Content Type: text/css
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/tiktok.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\tiktok.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/visa.png
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\visa.png
+Content Type: image/png
+
+Uri: https://subito.safegyme.shop/6y5vscqf/kg51x/343fdldg/services/subito/youtube.svg
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\6y5vscqf\kg51x\343fdldg\services\subito\youtube.svg
+Content Type: image/svg+xml
+
+Uri: https://subito.safegyme.shop/get/87YY72FG51H22/
+File Name: C:\Downloaded Web Sites\subito.safegyme.shop\get\87YY72FG51H22\index.htm
+Content Type: text/html
+

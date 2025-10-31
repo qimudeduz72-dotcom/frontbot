@@ -1,0 +1,36 @@
+version: "3.9"
+
+services:
+  myapp:
+    build: .
+    container_name: myapp
+    restart: always
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+    depends_on:
+      - rabbitmq
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    restart: always
+    ports:
+      - "5672:5672"   # RabbitMQ (AMQP)
+      - "15672:15672" # RabbitMQ Web UI
+    environment:
+      RABBITMQ_DEFAULT_USER: weewwe545fx
+      RABBITMQ_DEFAULT_PASS: ewxgret55
+    volumes:
+      - ./rabbitmq-data:/var/lib/rabbitmq
+
+volumes:
+  rabbitmq-data:
+  data:
+  uploads:
