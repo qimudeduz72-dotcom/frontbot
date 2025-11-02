@@ -15,7 +15,7 @@ services:
       - ./data:/app/data
       - ./uploads:/app/uploads
     depends_on:
-      - rabbitmq:
+      rabbitmq:
         condition: service_healthy
 
   rabbitmq:
