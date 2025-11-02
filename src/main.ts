@@ -5,7 +5,9 @@ import { join } from 'path';
 import * as express from 'express';
 
 async function bootstrap() {
-  const app = await NestFactory.create<NestExpressApplication>(AppModule);
+  const app = await NestFactory.create<NestExpressApplication>(AppModule,
+    {logger: ['error', 'warn', 'log', 'debug', 'verbose'], }
+  );
 
   // Указываем папку с шаблонами и движок EJS
   app.setBaseViewsDir(join(__dirname, '..', 'views'));
