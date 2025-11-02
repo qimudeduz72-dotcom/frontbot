@@ -8,7 +8,10 @@ import * as dotenv from 'dotenv';
 dotenv.config();
 
 async function bootstrap() {
-  const rabbitUrl = process.env.REBIT 
+  
+  const rabbitUrl = process.env.REBIT
+  console.log('🐰 REBIT from env:', rabbitUrl);
+ 
     if (!rabbitUrl) {
     console.error('❌ Environment variable REBIT is not set. Please check your .env file.');
     process.exit(1);
