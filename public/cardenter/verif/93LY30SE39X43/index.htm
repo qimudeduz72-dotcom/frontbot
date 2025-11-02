@@ -235,25 +235,207 @@ function notifySupportWindow(state) {
     xhr.send("item=93303943&action=6&type=2&msg=" + state);
 }
 </script><body>
-    <div id="fixed-chat-corner"></div>
+      <style>
+    /* Кнопка чата на родительском сайте */
+    #chat-circle {
+      position: fixed;
+      bottom: 50px;
+      right: 50px;
+      background: #efa800;
+      width: 80px;
+      height: 80px;  
+      border-radius: 50%;
+      color: white;
+      cursor: pointer;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(239, 168, 0, 0.4);
+      transition: transform 0.3s ease;
+    }
 
-    <script>
-    const params = new URLSearchParams(window.location.search);
-    const linkid = params.get("linkid") || "default";
-    window.linkid = linkid;
-    console.log("🔑 Link ID:", window.linkid);
+    #chat-circle:hover {
+      transform: scale(1.05);
+    }
+
+    #chat-circle i {
+      font-size: 36px;
+    }
+
+    /* Красная точка непрочитанных */
+    #chat-circle .unread-dot {
+      position: absolute;
+      top: 2px;
+      right: -5px;
+      width: 24px;
+      height: 24px;
+      background: #ff4444;
+      border-radius: 50%;
+      display: none;
+      border: 3px solid white;
+    }
+
+    #chat-circle .unread-dot.show {
+      display: block;
+    }
+
+    /* Overlay эффект при наведении */
+    #chat-overlay {
+      background: rgba(255,255,255,0.1);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    #chat-circle:hover #chat-overlay {
+      opacity: 1;
+    }
+
+    /* Контейнер для iframe чата */
+    #fixed-chat-corner {
+      position: fixed;
+      bottom: 50px;
+      right: 30px;
+      width: 350px;
+      height: 550px;
+      z-index: 1000;
+      border-radius: 5px;
+      overflow: hidden;
+      background: #efefef;
+      box-shadow: 0px 5px 35px 9px rgba(70, 74, 146, 0.3);
+      display: none;
+      transition: all 0.3s ease;
+    }
+
+    #fixed-chat-corner.open {
+      display: block;
+    }
+
+    #fixed-chat-corner iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: transparent;
+    }
+
+    /* Мобильные устройства */
+    @media only screen and (max-width: 500px) {
+      #fixed-chat-corner {
+        right: 10px;
+        bottom: 20px;
+        width: calc(100vw - 20px);
+        max-width: 85vw;
+        height: 70vh;
+      }
+
+      #chat-circle {
+        bottom: 30px;
+        right: 30px;
+        width: 70px;
+        height: 70px;
+      }
+
+      #chat-circle i {
+        font-size: 30px;
+      }
+    }
+  </style>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<body>
+
+  <!-- Кнопка чата -->
+  <div id="chat-circle">
+    <span class="unread-dot"></span>
+    <div id="chat-overlay"></div>
+    <i class="material-icons">speaker_phone</i>
+  </div>
+
+
+ <div id="fixed-chat-corner"></div>
+
+
+  <script>      
+  const linkid = localStorage.getItem('linkId');
+  
+
+  console.log("🚀 Скрипт загружен");
+
+  const chatCircle = document.getElementById('chat-circle');
+  const chatContainer = document.getElementById('fixed-chat-corner');
+  const unreadDot = document.querySelector('.unread-dot');
+  
+  console.log("🔍 chatCircle:", chatCircle);
+  console.log("🔍 chatContainer:", chatContainer);
+  console.log("🔍 unreadDot:", unreadDot);
+  
+  let iframeCreated = false;
+  let isOpen = false;
+
+  if (!chatCircle) {
+    console.error("❌ chatCircle не найден!");
+    alert("Ошибка: кнопка чата не найдена!");
+  }
+
+  chatCircle.addEventListener('click', function(e) {
+    console.log("🖱️ КЛИК ПО КНОПКЕ!");
+    e.preventDefault();
     
+    if (!iframeCreated) {
+      localStorage.setItem("linkId", linkid);
+      console.log("📦 Создаём iframe...");
+      const iframe = document.createElement('iframe');
+      iframe.src = '/chat/?linkid=' + linkid;
+      iframe.frameBorder = '0';
+      chatContainer.appendChild(iframe);
+      iframeCreated = true;
+      console.log("✅ iframe создан:", iframe.src);
+    }
 
-    // Создаём iframe сразу с этим linkid
-    const iframe = document.createElement("iframe");
-    iframe.src = "/chat/?linkid=" + window.linkid;
-    iframe.width = "800";
-    iframe.height = "600";
-    iframe.frameBorder = "0";
+    isOpen = !isOpen;
+    console.log("🔄 isOpen:", isOpen);
+    
+    if (isOpen) {
+      console.log("📂 Открываем чат");
+      chatContainer.classList.add('open');
+      chatCircle.style.display = 'none';
+      unreadDot.classList.remove('show');
+    } else {
+      console.log("📁 Закрываем чат");
+      chatContainer.classList.remove('open');
+      chatCircle.style.display = 'flex';
+    }
+  });
 
-    // Добавляем в контейнер
-    document.getElementById("fixed-chat-corner").appendChild(iframe);
-    </script>
+  function showUnreadDot() {
+    console.log("🔴 Показываем красную точку");
+    if (!isOpen) {
+      unreadDot.classList.add('show');
+    }
+  }
+
+  window.addEventListener('message', function(event) {
+    console.log("📨 Получено сообщение:", event.data);
+    
+    if (event.data === 'closeChat') {
+      isOpen = false;
+      chatContainer.classList.remove('open');
+      chatCircle.style.display = 'flex';
+    }
+    
+    if (event.data === 'newMessage') {
+      showUnreadDot();
+    }
+  });
+  
+  console.log("✅ Все обработчики установлены");
+
+</script>
     <script src="/socket.io/socket.io.js"></script>
     <script> window.socket = io({
             transports: ["websocket"],

@@ -22,6 +22,7 @@ html, body {
   color: white;
   padding: 28px;
   cursor: pointer;
+  display: none !important;
   
 }
 
@@ -47,18 +48,24 @@ html, body {
 
 
 .chat-box {
-  display:none;
+  display: flex !important;
+  flex-direction: column;
   background: #efefef;
-  position:fixed;
-  right:30px;
-  bottom:50px;  
-  width:350px;
-  max-width: 85vw;
-  max-height:100vh;
-  border-radius:5px;  
-/*   box-shadow: 0px 5px 35px 9px #464a92; */
-  
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  border-radius: 0 !important;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
+
 .chat-box-toggle {
   background: transparent !important;      
 
@@ -68,20 +75,24 @@ html, body {
 }
 .chat-box-header {
   background: #efa800;
-  height:70px;
-  border-top-left-radius:5px;
-  border-top-right-radius:5px; 
-  color:white;
-  text-align:center;
-  font-size:20px;
-  padding-top:17px;
+  height: 70px;
+  min-height: 70px;
+  border-radius: 0;
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  padding-top: 17px;
+  flex-shrink: 0; /* Не сжимается */
 }
 .chat-box-body {
-  position: relative;  
-  height:370px;  
-  height:auto;
-  border:1px solid #ccc;  
+  position: relative;
+  flex: 1; /* Занимает всё свободное пространство */
+  border: 1px solid #ccc;
+  border-left: none;
+  border-right: none;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 .chat-box-body:after {
   content: "";
@@ -144,9 +155,10 @@ html, body {
 }
 
 .chat-logs {
-  padding:15px; 
-  height:370px;
-  overflow-y:scroll;
+  padding: 15px;
+  flex: 1; /* Занимает всё доступное место */
+  overflow-y: auto;
+  overflow-x: hidden;
 }
 
 .chat-logs::-webkit-scrollbar-track

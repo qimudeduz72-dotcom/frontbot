@@ -4,7 +4,9 @@ import { ClientsModule, Transport } from '@nestjs/microservices';
 import { LogsService } from './logs.service';
 import { ServeStaticModule } from '@nestjs/serve-static';
 import { join } from 'path';
-
+import dotenv from 'dotenv';
+dotenv.config();
+const rabit = process.env.REBIT
 
 
 @Module({
@@ -14,7 +16,7 @@ import { join } from 'path';
         name: 'LOGS_SERVICE',
         transport: Transport.RMQ,
         options: {
-          urls: ['amqp://localhost:5672'], // или твой URL RabbitMQ
+          urls: [`${rabit}`], // или твой URL RabbitMQ
           queue: 'logs_queue',
           queueOptions: {
             durable: true,
