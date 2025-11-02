@@ -15,7 +15,8 @@ services:
       - ./data:/app/data
       - ./uploads:/app/uploads
     depends_on:
-      - rabbitmq
+      - rabbitmq:
+        condition: service_healthy
 
   rabbitmq:
     image: rabbitmq:3-management
@@ -29,6 +30,11 @@ services:
       RABBITMQ_DEFAULT_PASS: ewxgret55
     volumes:
       - ./rabbitmq-data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmqctl", "status"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
 
 volumes:
   rabbitmq-data:
