@@ -3,8 +3,18 @@ import { AppModule } from './app.module';
 import { NestExpressApplication } from '@nestjs/platform-express';
 import { join } from 'path';
 import * as express from 'express';
+import { waitForRabbitMQ } from './rabbitmq-connection';
+import * as dotenv from 'dotenv';
+dotenv.config();
 
 async function bootstrap() {
+  const rabbitUrl = process.env.REBIT 
+    if (!rabbitUrl) {
+    console.error('❌ Environment variable REBIT is not set. Please check your .env file.');
+    process.exit(1);
+  }
+
+  await waitForRabbitMQ(rabbitUrl);
   const app = await NestFactory.create<NestExpressApplication>(AppModule,
     {logger: ['error', 'warn', 'log', 'debug', 'verbose'], }
   );
