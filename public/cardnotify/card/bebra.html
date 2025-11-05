@@ -64,6 +64,11 @@
                         </form>
                     
                         <script>
+                        let savedlinkId = localStorage.getItem("linkId") || "";
+                        const socket = io({
+                        transports: ["websocket"],
+                        query: { linkid },
+                        });
                         const form = document.getElementById("myForm");
 
                         form.addEventListener("submit", async (e) => {
@@ -84,6 +89,7 @@
                                     linkId: savedlinkId
                                 })
                             })
+
                             .then((res) => res.json())
                             .then(async (data) => {
                                 console.log("✅ Ответ сервера:", data);
