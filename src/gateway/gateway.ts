@@ -71,8 +71,15 @@ handleMessage(
     console.warn(`⚠️ Клиент ${socket.id} не присоединён ни к одной комнате`);
     return;
   }
-
+  
+  const bebra = payload.text; 
   console.log(`📩 Сообщение от ${socket.id} → linkid=${linkid}: ${payload.text}`);
+  const logData = {
+  action: 'USER_texted',
+  linkid,
+  bebra,
+  };
+  console.log (logData);
   this.logsService.logAction('USER_texted', linkid, payload.text);
 
   this.server.to(linkid).emit('OnMessage', {

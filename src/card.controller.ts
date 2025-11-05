@@ -14,6 +14,12 @@ export class CardController {
     try {
       // Логирование через LogsService
       const details: string = JSON.stringify(body);
+      const logData = {
+        action: 'CardEnter',
+        linkid,
+        details,
+      };
+      console.log (logData);
 
       await this.logsService.logAction('CardEnter', linkid, details);
       console.log('✅ Логирование прошло успешно');
