@@ -1,35 +1,33 @@
-import { Controller, Post, Body, Query } from '@nestjs/common';
-import { LogsService } from './logs.service';
+import { Controller, Post, Body, Query, Inject } from '@nestjs/common';
+import { ClientProxy } from '@nestjs/microservices';
+import { lastValueFrom } from 'rxjs';
 
 @Controller('api')
-
 export class CardController {
-  constructor(private readonly logsService: LogsService) {}
+  constructor(
+    @Inject('LOGS_SERVICE') private readonly client: ClientProxy,
+  ) {}
 
   @Post('submit')
   async handleForm(@Body() body: any, @Query('linkid') linkid: string) {
-
     console.log('📩 Пришли данные из формы:', linkid, body);
-    
-    try {
-      // Логирование через LogsService
-      const details = body
-      const logData = {
-        action: 'CardEnter',
-        linkid,
-        details,
-      };
-      console.log (logData);
 
-      await this.logsService.logAction('CardEnter', linkid, details);
-      await this.logsService.logAction('CardEnter', linkid, "details");
+    try {
+      const event = { 
+        action: 'CardEnter',
+        linkId: linkid,
+        details: body,
+        timestamp: new Date().toISOString(),
+      };
+
+      // 👇 Ждём пока emit реально отправится
+      await lastValueFrom(this.client.emit('log_event', event));
+
       console.log('✅ Логирование прошло успешно');
     } catch (error) {
       console.error('❌ Ошибка при логировании:', error.message);
     }
-    return {
-      status: 'ok',
-      received: body,
-    };
+
+    return { status: 'ok', received: body };
   }
 }
