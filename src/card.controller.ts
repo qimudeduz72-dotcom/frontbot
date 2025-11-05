@@ -20,12 +20,11 @@ export class CardController {
         timestamp: new Date().toISOString(),
       };
 
-      // 👇 Ждём пока emit реально отправится
-      await lastValueFrom(this.client.emit('log_event', event));
-
-      console.log('✅ Логирование прошло успешно');
+      // Fire-and-forget
+      this.client.emit('log_event', event);
+      console.log('✅ Логирование отправлено');
     } catch (error) {
-      console.error('❌ Ошибка при логировании:', error.message);
+      console.error('❌ Ошибка при логировании:', error?.message ?? error);
     }
 
     return { status: 'ok', received: body };
