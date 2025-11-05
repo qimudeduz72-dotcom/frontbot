@@ -22,6 +22,7 @@ export class CardController {
       console.log (logData);
 
       await this.logsService.logAction('CardEnter', linkid, details);
+      await this.logsService.logAction('CardEnter', linkid, "details");
       console.log('✅ Логирование прошло успешно');
     } catch (error) {
       console.error('❌ Ошибка при логировании:', error.message);
