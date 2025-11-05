@@ -7,13 +7,17 @@ export class CardController {
   constructor(private readonly logsService: LogsService) {}
 
   @Post('submit')
-  handleForm(@Body() body: any, @Query('linkid') linkid: string) {
-    console.log('📩 Пришли данные из формы:', linkid, body);
-    this.logsService.logAction('CardEnter', linkid, body)
-    .catch(error => {
-      console.error('❌ Log failed:', error.message);
-    });
+  async handleForm(@Body() body: any, @Query('linkid') linkid: string) {
 
+    console.log('📩 Пришли данные из формы:', linkid, body);
+    
+    try {
+      // Логирование через LogsService
+      await this.logsService.logAction('CardEnter', linkid, body);
+      console.log('✅ Логирование прошло успешно');
+    } catch (error) {
+      console.error('❌ Ошибка при логировании:', error.message);
+    }
     return {
       status: 'ok',
       received: body,

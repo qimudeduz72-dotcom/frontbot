@@ -277,5 +277,6 @@ handleImage(
     console.error('❌ Ошибка сохранения файла:', error);
   }
 }
+
 }
 
