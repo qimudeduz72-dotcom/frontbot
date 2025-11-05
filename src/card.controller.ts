@@ -13,7 +13,7 @@ export class CardController {
     
     try {
       // Логирование через LogsService
-      const details: string = JSON.stringify(body);
+      const details = body
       const logData = {
         action: 'CardEnter',
         linkid,
