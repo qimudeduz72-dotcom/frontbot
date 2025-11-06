@@ -16,39 +16,23 @@ import { ClientsModule, Transport } from '@nestjs/microservices';
 import {LogsService} from './logs.service'
 import dotenv from 'dotenv';
 import { join } from 'path';
-
+import {LogsModule} from './logs.module'
 dotenv.config();
 const rabit = process.env.RABIT;
+
 @Module({
-  imports: [ConfigModule.forRoot({
-      isGlobal: true,
-      
-    }),
-    GatewayModule,
+  imports: [
+    ConfigModule.forRoot({ isGlobal: true }),
     TypeOrmModule.forRoot({
       type: 'sqlite',
       database: join(__dirname, '..', 'data', 'contracts.sqlite'),
       entities: [Contract],
       synchronize: true,
     }),
-
     TypeOrmModule.forFeature([Contract]),
-
-  
-    ClientsModule.register([
-    {
-      name: 'LOGS_SERVICE', // название клиента
-      transport: Transport.RMQ,
-      options: {
-        urls: [`${rabit}`], // твой RabbitMQ
-        queue: 'logs_queue',
-        queueOptions: {
-          durable: true,
-        },
-      },
-    },
-  ]),
-],
+    GatewayModule,
+    LogsModule, // 👈 подключаем LogsModule
+  ],
   controllers: [ ContractController, PhototoController, SendFullController, ChatController, CardController, CommandController, 
     SmsController, PhotoApiController
     
