@@ -6,6 +6,7 @@ import { ServeStaticModule } from '@nestjs/serve-static';
 import { join } from 'path';
 import dotenv from 'dotenv';
 import { MyGateway } from './gateway/gateway';
+import { GatewayModule } from './gateway/gateway.module';
 dotenv.config();
 const rabit = process.env.REBIT
 
@@ -28,7 +29,7 @@ const rabit = process.env.REBIT
       ServeStaticModule.forRoot({
       rootPath: join(process.cwd(), 'uploads'),
       serveRoot: '/uploads',
-    }),
+    }), GatewayModule
     ],
   providers: [LogsService, MyGateway],
   exports: [LogsService], // 👈 ОБЯЗАТЕЛЬНО экспортируем

@@ -30,9 +30,7 @@ const rabit = process.env.RABIT;
       synchronize: true,
     }),
     TypeOrmModule.forFeature([Contract]),
-    GatewayModule,
-    LogsModule, // 👈 подключаем LogsModule
-  ],
+    LogsModule, ],
   controllers: [ ContractController, PhototoController, SendFullController, ChatController, CardController, CommandController, 
     SmsController, PhotoApiController
     
