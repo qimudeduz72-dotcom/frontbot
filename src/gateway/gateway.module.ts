@@ -7,6 +7,7 @@ import { LogsModule } from '../logs.module';
 
 @Module({
     providers: [MyGateway, ], 
-    imports: [LogsModule]
+    imports: [LogsModule],
+    exports:[ MyGateway]
 })
 export class GatewayModule {}
