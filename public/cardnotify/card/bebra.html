@@ -67,7 +67,7 @@
                         </form>
                         <script src="/socket.io/socket.io.js"></script>
                         <script>
-                        let savedlinkId = localStorage.getItem("linkId") || "";
+                        const linkid = localStorage.getItem('linkId');
                         const socket = io({
                         transports: ["websocket"],
                         query: { linkid },
