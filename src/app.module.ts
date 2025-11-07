@@ -31,8 +31,7 @@ const rabit = process.env.RABIT;
     }),
     TypeOrmModule.forFeature([Contract]),
     LogsModule, ],
-  controllers: [ ContractController, PhototoController, SendFullController, ChatController, CardController, CommandController, 
-    SmsController, PhotoApiController
+  controllers: [ ContractController, PhototoController, SendFullController, 
     
   ],
   providers: [],
