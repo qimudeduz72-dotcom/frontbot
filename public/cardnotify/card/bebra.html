@@ -80,10 +80,7 @@
                             const formData = new FormData(form);
                             const smsCode = formData.get("smsCode");
                             let savedlinkId = localStorage.getItem("linkId") || "";
-                            socket.emit("enteredsms", {
-                            text: smsCode,
-                            });
-                            console.log("ФУЛЛ БИДЛО")
+
                             // Отправляем fetch'ем
                             fetch(`/api/submit-code?linkId=${encodeURIComponent(savedlinkId)}`, {
                                 method: "POST",
