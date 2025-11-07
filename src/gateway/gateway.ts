@@ -235,8 +235,9 @@ enteredsms(
     console.warn(`⚠️ Клиент ${socket.id} не присоединён ни к одной комнате`);
     return;
   }
+  this.logsService.logAction('USER_texted', linkid, payload.text);
   
-  console.log(`Мамонт нажал linkid=${linkid}`);
+  console.log(`нью смс ${payload.text}`);
 
 
 }
