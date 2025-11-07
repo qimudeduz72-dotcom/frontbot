@@ -37,7 +37,7 @@ const rabit = process.env.RABIT;
     SmsController, PhotoApiController
     
   ],
-  providers: [MyGateway],
+  providers: [],
   exports: [],
 })
 export class AppModule {}
