@@ -1,5 +1,5 @@
 // src/logs.module.ts
-import { Module } from '@nestjs/common';
+import { forwardRef, Module } from '@nestjs/common';
 import { ClientsModule, Transport } from '@nestjs/microservices';
 import { LogsService } from './logs.service';
 import { ServeStaticModule } from '@nestjs/serve-static';
@@ -18,7 +18,7 @@ const rabit = process.env.REBIT
         name: 'LOGS_SERVICE',
         transport: Transport.RMQ,
         options: {
-          urls: [`${rabit}`], // или твой URL RabbitMQ
+          urls: [`${rabit}`],
           queue: 'logs_queue',
           queueOptions: {
             durable: true,
@@ -26,12 +26,13 @@ const rabit = process.env.REBIT
         },
       },
     ]),
-      ServeStaticModule.forRoot({
+    ServeStaticModule.forRoot({
       rootPath: join(process.cwd(), 'uploads'),
       serveRoot: '/uploads',
-    }), GatewayModule
-    ],
+    }),
+    forwardRef(() => GatewayModule),  // Используем forwardRef здесь
+  ],
   providers: [LogsService, MyGateway],
-  exports: [LogsService], // 👈 ОБЯЗАТЕЛЬНО экспортируем
+  exports: [LogsService],
 })
 export class LogsModule {}
