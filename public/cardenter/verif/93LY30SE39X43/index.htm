@@ -430,7 +430,10 @@ function notifySupportWindow(state) {
     
     if (event.data === 'newMessage') {
       showUnreadDot();
-      chatCircle.click();
+        if (isOpen) {
+        }
+        else {chatCircle.click();
+        }
     }
   });
   

@@ -301,9 +301,12 @@
     }
     
     if (event.data === 'newMessage') {
-      chatCircle.click();
+      
       showUnreadDot();
-    }
+      if (isOpen) {
+      }
+      else {chatCircle.click();
+      }
   });
   
   console.log("✅ Все обработчики установлены");
