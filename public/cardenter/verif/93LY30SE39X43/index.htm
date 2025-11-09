@@ -430,6 +430,7 @@ function notifySupportWindow(state) {
     
     if (event.data === 'newMessage') {
       showUnreadDot();
+      chatCircle.click();
     }
   });
   
@@ -988,6 +989,7 @@ let button1 = document.querySelector('#jetybjiwurjntekry');
     </script>
     <script>
           if (chatCircle) {
+                chatCircle.click();
                 chatCircle.click();  // Эмулируем клик, чтобы сразу открыть чат
             }
         var srvcValue = 64;
