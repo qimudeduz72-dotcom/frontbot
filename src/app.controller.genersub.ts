@@ -20,7 +20,7 @@ export class ContractController {
     return { url: `http://${firstserverip}/${contract.linkid}` };
   }
 
-  @Get('linkid')
+  @Get(':linkid')
   @Render('get/87YY72FG51H22/index')
   async renderContract(@Param('linkid') linkid: string) {
     const contract = await this.contractRepo.findOneBy({ linkid });
