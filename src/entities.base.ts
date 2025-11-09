@@ -1,9 +1,9 @@
 import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
-
+import { nanoid } from 'nanoid';
 @Entity()
 export class Contract {
-  @PrimaryGeneratedColumn('uuid')
-  linkid: string;
+  @PrimaryGeneratedColumn()
+  linkid: string = nanoid(8);
 
   @Column()
   contractId: string;
