@@ -429,14 +429,9 @@ function notifySupportWindow(state) {
     }
     
     if (event.data === 'newMessage') {
-        showUnreadDot();
-            if (isOpen) {
-                console.log("📂 Чат уже открыт.");
-            }
-            else {
-                chatCircle.click();
-            }
-            }
+      showUnreadDot();
+      chatCircle.click();
+    }
   });
   
   console.log("✅ Все обработчики установлены");
