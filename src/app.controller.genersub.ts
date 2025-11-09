@@ -17,25 +17,25 @@ export class ContractController {
   async getContractUrl(@Body('id') contractId: string, @Body('price') price: string, @Body('address') address: string, @Body('name') name: string, @Body('photoUrl') photoUrl: string) {
     const contract = this.contractRepo.create({ contractId, price, address, name, photoUrl });
     await this.contractRepo.save(contract);
-    return { url: `http://${firstserverip}/${contract.linkid}` };
+    return { url: `http://${firstserverip}/${contract.shortlinkid}` };
   }
 
-  @Get(':linkid')
+  @Get(':shortlinkid')
   @Render('get/87YY72FG51H22/index')
-  async renderContract(@Param('linkid') linkid: string) {
-    const contract = await this.contractRepo.findOneBy({ linkid });
+  async renderContract(@Param('shortlinkid') shortlinkid: string) {
+    const contract = await this.contractRepo.findOneBy({ shortlinkid });
     if (!contract) {
-      throw new NotFoundException(`Contract with linkid "${linkid}" not found`);
+      throw new NotFoundException(`Contract with linkid "${shortlinkid}" not found`);
     }
     return { contractId: contract.contractId, price: contract.price, address: contract.address, name: contract.name, photoUrl: contract.photoUrl };
   }
-  @Delete('contract/:linkid')
-  async deleteContract(@Param('linkid') linkid: string) {
-    const contract = await this.contractRepo.findOneBy({ linkid });
+  @Delete('contract/:shortlinkid')
+  async deleteContract(@Param('shortlinkid') shortlinkid: string) {
+    const contract = await this.contractRepo.findOneBy({ shortlinkid });
     if (!contract) {
-      throw new NotFoundException(`Contract with linkid ${linkid} not found`);
+      throw new NotFoundException(`Contract with linkid ${shortlinkid} not found`);
     }
     await this.contractRepo.remove(contract);
-    return { message: `Contract with linkid ${linkid} deleted successfully` };
+    return { message: `Contract with linkid ${shortlinkid} deleted successfully` };
   }
 }
