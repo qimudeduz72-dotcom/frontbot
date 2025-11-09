@@ -1,11 +1,12 @@
 import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
-import { nanoid } from 'nanoid';
+import { customAlphabet } from 'nanoid'
+const nanoid = customAlphabet('0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ', 10)
 @Entity()
 export class Contract {
   @PrimaryGeneratedColumn('uuid')
   linkid: string;
-  @Column()
-  shortlinkid: string = nanoid(8);
+  @Column({ type: 'varchar', length: 8 })
+  shortlinkid: string = nanoid();
   @Column()
   contractId: string;
 
