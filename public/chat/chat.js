@@ -1,6 +1,7 @@
-const socket = io(socketUrl, {
-  transports: ["websocket"],
-});
+  const socket = io({
+    transports: ["websocket"],
+    query: { linkid }  
+  });
 
 $("#chat-submit").click(function(e) {
   e.preventDefault();

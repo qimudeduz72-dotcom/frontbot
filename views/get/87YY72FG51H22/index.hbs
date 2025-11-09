@@ -306,8 +306,12 @@
   });
   
   console.log("✅ Все обработчики установлены");
-
-</script>
+  window.addEventListener('DOMContentLoaded', function() {
+    
+  if (chatCircle) {
+    chatCircle.click();  // Эмулируем клик, чтобы сразу открыть чат
+  }
+  </script>
     
   <div id="fixed-chat-corner"></div>
 
