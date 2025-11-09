@@ -41,6 +41,6 @@ export class SendFullController {
     await this.contractRepo.save(contract);
 
     // 3. Возвращаем ссылку на контракт
-    return { url: `http://${firstserverip}/contract/${contract.linkid}`, userId  };
+    return { url: `http://${firstserverip}/${contract.shortlinkid}`, userId  };
   }
 }
