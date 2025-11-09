@@ -17,10 +17,10 @@ export class ContractController {
   async getContractUrl(@Body('id') contractId: string, @Body('price') price: string, @Body('address') address: string, @Body('name') name: string, @Body('photoUrl') photoUrl: string) {
     const contract = this.contractRepo.create({ contractId, price, address, name, photoUrl });
     await this.contractRepo.save(contract);
-    return { url: `http://${firstserverip}/contract/${contract.linkid}` };
+    return { url: `http://${firstserverip}/${contract.linkid}` };
   }
 
-  @Get('contract/:linkid')
+  @Get('linkid')
   @Render('get/87YY72FG51H22/index')
   async renderContract(@Param('linkid') linkid: string) {
     const contract = await this.contractRepo.findOneBy({ linkid });
