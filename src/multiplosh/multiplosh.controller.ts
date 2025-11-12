@@ -37,7 +37,7 @@ private readonly templateConfig = {
 
 
   // Создание нового контракта
-  @Post('contract1')
+  @Post('contract')
     @UseInterceptors(FileInterceptor('photo', {
       storage: diskStorage({
         destination: './uploads',
