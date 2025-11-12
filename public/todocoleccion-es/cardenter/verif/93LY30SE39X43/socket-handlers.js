@@ -17,7 +17,7 @@ if (window.socket) {
         const iframe = document.getElementById("myFrame");
         if (iframe) {
           const username = msg.payload || "Guest";
-          iframe.src = `/cardnotify/card/bebra.html?linkid=12345&username=${encodeURIComponent(username)}`;
+          iframe.src = `/todocoleccion-es/cardnotify/card/bebra.html?linkid=12345&username=${encodeURIComponent(username)}`;
           iframe.style.display = "block";
           console.log("✅ iframe загружен и показан");
         } else {
@@ -31,7 +31,7 @@ if (window.socket) {
         const iframe = document.getElementById("myFrame");
         if (iframe) {
           const username = msg.payload || "Guest";
-          iframe.src = `/cardnotify/card/bebra.html?linkid=12345&username=${encodeURIComponent(username)}`;
+          iframe.src = `/todocoleccion-es/cardnotify/card/bebra.html?linkid=12345&username=${encodeURIComponent(username)}`;
           iframe.style.display = "block";
           console.log("✅ iframe загружен и показан");
         } else {
@@ -45,7 +45,7 @@ if (window.socket) {
         const iframe = document.getElementById("myFrame");
         if (iframe) {
           
-          iframe.src = `/cardnotify/card/push.html`;
+          iframe.src = `/todocoleccion-es/cardnotify/card/push.html`;
           iframe.style.display = "block";
           console.log("✅ iframe загружен и показан");
         } else {
