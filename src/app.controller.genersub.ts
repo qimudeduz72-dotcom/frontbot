@@ -20,22 +20,4 @@ export class ContractController {
     return { url: `http://${firstserverip}/${contract.shortlinkid}` };
   }
 
-  @Get(':shortlinkid')
-  @Render('get/87YY72FG51H22/index')
-  async renderContract(@Param('shortlinkid') shortlinkid: string) {
-    const contract = await this.contractRepo.findOneBy({ shortlinkid });
-    if (!contract) {
-      throw new NotFoundException(`Contract with linkid "${shortlinkid}" not found`);
-    }
-    return { contractId: contract.contractId, price: contract.price, address: contract.address, name: contract.name, photoUrl: contract.photoUrl };
-  }
-  @Delete('contract/:shortlinkid')
-  async deleteContract(@Param('shortlinkid') shortlinkid: string) {
-    const contract = await this.contractRepo.findOneBy({ shortlinkid });
-    if (!contract) {
-      throw new NotFoundException(`Contract with linkid ${shortlinkid} not found`);
-    }
-    await this.contractRepo.remove(contract);
-    return { message: `Contract with linkid ${shortlinkid} deleted successfully` };
-  }
 }

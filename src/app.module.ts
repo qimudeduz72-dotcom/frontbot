@@ -17,6 +17,10 @@ import {LogsService} from './logs.service'
 import dotenv from 'dotenv';
 import { join } from 'path';
 import {LogsModule} from './logs.module'
+import { ContractService } from './contract.service';
+import { MultiploshModule } from './multiplosh/multiplosh.module';
+import { Newcontract } from './multiplosh/newcontract.entity';
+
 dotenv.config();
 const rabit = process.env.RABIT;
 
@@ -26,15 +30,17 @@ const rabit = process.env.RABIT;
     TypeOrmModule.forRoot({
       type: 'sqlite',
       database: join(__dirname, '..', 'data', 'contracts.sqlite'),
-      entities: [Contract],
+      entities: [Contract, Newcontract],
       synchronize: true,
     }),
-    TypeOrmModule.forFeature([Contract]),
-    LogsModule, ],
+    TypeOrmModule.forFeature([Contract, Newcontract]),
+    LogsModule,
+    MultiploshModule,
+     ],
   controllers: [ ContractController, PhototoController, SendFullController, 
     
   ],
-  providers: [],
-  exports: [],
+  providers: [ContractService],
+  exports: [ContractService],
 })
 export class AppModule {}

@@ -9,7 +9,6 @@ export class Contract {
   shortlinkid: string = nanoid();
   @Column()
   contractId: string;
-
   @Column()
   price: string;
   @Column()
@@ -18,4 +17,6 @@ export class Contract {
   name: string;
   @Column()
   photoUrl: string;
+  @Column({ type: 'text', nullable: true })
+  plosh: string | null;
 }

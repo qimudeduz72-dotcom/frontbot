@@ -8,7 +8,7 @@ import * as dotenv from 'dotenv';
 dotenv.config();
 
 async function bootstrap() {
-  
+  /*
   const rabbitUrl = process.env.REBIT
   console.log('🐰 REBIT from env:', rabbitUrl);
  
@@ -18,10 +18,11 @@ async function bootstrap() {
   }
 
   await waitForRabbitMQ(rabbitUrl);
+  */
   const app = await NestFactory.create<NestExpressApplication>(AppModule,
     {logger: ['error', 'warn', 'log', 'debug', 'verbose'], }
   );
-
+  
   // Указываем папку с шаблонами и движок EJS
   app.setBaseViewsDir(join(__dirname, '..', 'views'));
   app.setViewEngine('hbs');

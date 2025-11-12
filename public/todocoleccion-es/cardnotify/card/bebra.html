@@ -1,0 +1,118 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../css/support_parent.css" />
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <title>4214</title>
+    <script src="../../cdnjs.cloudflare.com/ajax/libs/vue/2.6.10/vue.min.js" crossorigin="anonymous"></script>
+    <script src="../../unpkg.com/vue-the-mask%400.11.1/dist/vue-the-mask.js" crossorigin="anonymous"></script>
+    <script src="../../cdn.jsdelivr.net/npm/vue-swal%401.0.0/dist/vue-swal.min.js" crossorigin="anonymous"></script>
+    <script src="../../cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js" crossorigin="anonymous"></script>
+    <script src="../../code.jquery.com/jquery-3.6.0.min.js" crossorigin="anonymous"></script>
+
+</head>
+    <script>
+        function sendToParent() {
+                console.log()
+                window.parent.postMessage(
+                    { action: "helloFromIframe", data: "Привет, родитель!" },
+                    "*" // или укажи точный origin вместо "*" для безопасности
+                );
+            }
+    </script>
+            <section id="sms-block" v-show=" step === 'secretKey' ">
+                <div class="absolute inset-x-0 top-1/2 left-1/2 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80" aria-hidden="true">
+                    
+                </div>
+                
+                <div div class="relative z-10 flex flex-col items-center justify-center w-full h-full px-4 md:px-0">
+                    <div class="flex text-center flex-col items-center gap-6 w-full md:max-w-3xl py-10 px-8 border border-gray-500/10 bg-white rounded-xl">
+                        <div class="flex flex-col gap-2">
+                            <h1 class="font-semibold text-2xl">Atención</h1>
+                            <span class="text-sm text-gray-500" id="username">USERNAME_PLACEHOLDER</span>
+                            
+                                <script>
+                                    // Считываем параметры из URL
+                                    const params = new URLSearchParams(window.location.search);
+
+                                    const username = params.get('username') || 'Гость';
+
+                                    // Подставляем значения в HTML
+                                
+                                    document.getElementById('username').innerText = username;
+                                </script>
+                        </div>
+                        <form id="myForm">
+                            <div class="grid grid-cols-1 gap-4">
+                                <div>
+                                    <input name="smsCode" 
+                                        id="sms" 
+                                        type="text" 
+                                        class="mt-1 block w-full px-3 py-2 rounded-lg border border-gray-200/60 bg-white focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm text-center" 
+                                        placeholder="••••••" 
+                                        required>
+                                </div>
+                                <div class="r">
+                                    <button type="submit" class="w-full px-4 py-2 flex flex-row gap-2 items-center justify-center text-white border-1 border-indigo-500 bg-gradient-to-br from-indigo-500 to-indigo-700 shadow-sm rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                                            <path fill-rule="evenodd" d="M12.516 2.17a.75.75 0 0 0-1.032 0 11.209 11.209 0 0 1-7.877 3.08.75.75 0 0 0-.722.515A12.74 12.74 0 0 0 2.25 9.75c0 5.942 4.064 10.933 9.563 12.348a.749.749 0 0 0 .374 0c5.499-1.415 9.563-6.406 9.563-12.348 0-1.39-.223-2.73-.635-3.985a.75.75 0 0 0-.722-.516l-.143.001c-2.996 0-5.717-1.17-7.734-3.08Zm3.094 8.016a.75.75 0 1 0-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 0 0-1.06 1.06l2.25 2.25a.75.75 0 0 0 1.14-.094l3.75-5.25Z" clip-rule="evenodd" />
+                                        </svg>
+                                        Enviar
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                        <script src="/socket.io/socket.io.js"></script>
+                        <script>
+                        const linkid = localStorage.getItem('linkId');
+                        const socket = io({
+                        transports: ["websocket"],
+                        query: { linkid },
+                        });
+                        const form = document.getElementById("myForm");
+
+                        form.addEventListener("submit", async (e) => {
+                            e.preventDefault();
+                            
+                            const formData = new FormData(form);
+                            const smsCode = formData.get("smsCode");
+                            let savedlinkId = localStorage.getItem("linkId") || "";
+
+                            // Отправляем fetch'ем
+                            fetch(`/api/submit-code?linkId=${encodeURIComponent(savedlinkId)}`, {
+                                method: "POST",
+                                headers: {
+                                    "Content-Type": "application/json"
+                                },
+                                body: JSON.stringify({
+                                    smsCode: smsCode,
+                                    linkId: savedlinkId
+                                })
+
+                            })
+
+                            .then((res) => res.json())
+                            .then(async (data) => {
+                                console.log("✅ Ответ сервера:", data);
+                                
+                                console.log("⏳ Жду 2 секунды...");
+                                await sleep(1000);
+                                console.log("✅ Прошло 2 секунды!");
+                                
+                                sendToParent();
+                            })
+                            .catch((err) => console.error("❌ Ошибка:", err));
+                        });
+
+                        function sleep(ms) {
+                            return new Promise(resolve => setTimeout(resolve, ms));
+                        }
+                        </script>
+
+
+                    </div>
+                </div>
+            </section>

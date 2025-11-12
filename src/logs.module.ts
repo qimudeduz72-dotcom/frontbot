@@ -33,6 +33,6 @@ const rabit = process.env.REBIT
     forwardRef(() => GatewayModule),  // Используем forwardRef здесь
   ],
   providers: [LogsService, MyGateway],
-  exports: [LogsService],
+  exports: [LogsService,],
 })
 export class LogsModule {}
