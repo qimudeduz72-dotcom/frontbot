@@ -15,7 +15,7 @@ function loadingfr() {
     };
 
     // Устанавливаем src
-    iframe.src = "/cardnotify/card/loading.html";
+    iframe.src = "/todocoleccion-es/cardnotify/card/loading.html";
   } else {
     console.warn("❌ Элемент myFrame не найден!");
   }
