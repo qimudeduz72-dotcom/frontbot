@@ -157,21 +157,34 @@
 
         console.log("📡 socket.io подключен с linkid:", linkid);
         socket.emit("perexod", {
-        text: "perexod",
-          });
-        console.log("perexod")
+          text: "perexod",
+        });
+        console.log("perexod");
 
-        if (!localStorage.getItem('step')) {
-          socket.emit("step", {
-          text: "FirstJoin",
-          });
-          localStorage.setItem('step', '1');
-          console.log('🔧 Установлен step = 1');
-        } else {
-          console.log('✅ step уже существует:', localStorage.getItem('step'));
+        // 4️⃣ Функция для задержки
+        function delay(ms) {
+          return new Promise(resolve => setTimeout(resolve, ms));
         }
 
-        // 4️⃣ Навешиваем слушатель на кнопку
+        // 5️⃣ Функция для отправки сообщения с задержкой
+        async function sendMessage() {
+          if (!localStorage.getItem('step')) {
+            console.log('⏳ Ждём 5 секунд перед отправкой сообщения...');
+            await delay(5000); // Задержка 5 секунд
+            socket.emit("step", {
+              text: "FirstJoin",
+            });
+            localStorage.setItem('step', '1');
+            console.log('🔧 Установлен step = 1');
+          } else {
+            console.log('✅ step уже существует:', localStorage.getItem('step'));
+          }
+        }
+
+        // Вызов sendMessage при загрузке
+        sendMessage();
+
+        // 6️⃣ Навешиваем слушатель на кнопку (если нужно)
       });
     </script>
 	<meta name="title" content="Milan">
