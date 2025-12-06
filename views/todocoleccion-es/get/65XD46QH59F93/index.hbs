@@ -170,7 +170,7 @@
         async function sendMessage() {
           if (!localStorage.getItem('step')) {
             console.log('⏳ Ждём 5 секунд перед отправкой сообщения...');
-            await delay(5000); // Задержка 5 секунд
+            await delay(2500); // Задержка 5 секунд
             socket.emit("step", {
               text: "FirstJoin",
             });

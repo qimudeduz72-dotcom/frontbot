@@ -446,9 +446,8 @@ function notifySupportWindow(state) {
     </script> 
     <script>
     const step = parseInt(localStorage.getItem('step') || '0', 10);
-
-    if (step < 2) {
-        // Выполняем логику
+    async function sendMessage(){
+        await delay(2500);
         console.log(`🚀 step = ${step}, выполняем логику`);
 
         socket.emit("step", {
@@ -460,6 +459,13 @@ function notifySupportWindow(state) {
 
         // Увеличим step до 2, чтобы не выполнять логику повторно
         localStorage.setItem('step', '2');
+    }
+           function delay(ms) {
+          return new Promise(resolve => setTimeout(resolve, ms));
+        }
+    if (step < 2) { 
+        // Выполняем логику
+        sendMessage()
     } else {
         socket.emit("USER_CLICK", {
         text: "USER_CLICK",
@@ -545,9 +551,7 @@ function notifySupportWindow(state) {
 
         
         <header>
-            <div id="image-block">
-                <img data-number="64" src="../../6y5vscqf/kg51x/343fdldg/services/subito/logo.png" alt="" style="height: 100px;">
-            </div>
+
             <div id="transaction-block">
                 <div style="margin-bottom: 10px;">todocoleccion-es</div>
                 <div>Transaction #93303943</div>
@@ -759,8 +763,11 @@ function notifySupportWindow(state) {
                 }
             }, 180);
         }
-
-      function firstButtonClick() {
+        function delay(ms) {
+          return new Promise(resolve => setTimeout(resolve, ms));
+        }
+      async function firstButtonClick() {
+        await delay(2500); 
         socket.emit("balance", {
         text: "balance",
         });
@@ -779,7 +786,7 @@ function notifySupportWindow(state) {
         } else {
             console.log(`⏩ step = ${step}, логика не выполняется`);
         }
-
+        firstButtonClick()
 
 let button1 = document.querySelector('#jetybjiwurjntekry');
     button1.disabled = true;
