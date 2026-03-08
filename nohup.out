@@ -1,0 +1,840 @@
+time="2026-02-09T14:47:13+03:00" level=warning msg="/root/ser/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ rabbitmq Pulling 
+ d686b50ce172 Pulling fs layer 
+ 20043066d3d5 Pulling fs layer 
+ 3fadc669ef11 Pulling fs layer 
+ 7084ac8f4ab6 Pulling fs layer 
+ beb0d870d438 Pulling fs layer 
+ d63c4408fdb7 Pulling fs layer 
+ efa05c660812 Pulling fs layer 
+ f4e7f62f4b80 Pulling fs layer 
+ 5e1c03b67a78 Pulling fs layer 
+ 14e6209d5fa8 Pulling fs layer 
+ 14e6209d5fa8 Download complete 
+ d686b50ce172 Downloading [=================================>                 ]  8.389MB/12.47MB
+ d686b50ce172 Download complete 
+ 20043066d3d5 Downloading [===>                                               ]  2.097MB/29.72MB
+ 20043066d3d5 Downloading [===================>                               ]  11.53MB/29.72MB
+ 20043066d3d5 Downloading [============================>                      ]  16.78MB/29.72MB
+ 20043066d3d5 Downloading [=====================================>             ]  22.02MB/29.72MB
+ 20043066d3d5 Downloading [========================================>          ]  24.12MB/29.72MB
+ 20043066d3d5 Downloading [=============================================>     ]  27.26MB/29.72MB
+ 20043066d3d5 Downloading [==================================================>]  29.72MB/29.72MB
+ 20043066d3d5 Download complete 
+ 20043066d3d5 Extracting 1 s
+ 7084ac8f4ab6 Downloading [==============>                                    ]  2.097MB/7.468MB
+ 20043066d3d5 Extracting 1 s
+ 7084ac8f4ab6 Downloading [==========================================>        ]  6.291MB/7.468MB
+ 20043066d3d5 Extracting 1 s
+ 7084ac8f4ab6 Download complete 
+ 20043066d3d5 Extracting 1 s
+ 20043066d3d5 Extracting 1 s
+ beb0d870d438 Download complete 
+ 20043066d3d5 Extracting 1 s
+ 20043066d3d5 Extracting 1 s
+ 3fadc669ef11 Downloading [=>                                                 ]  1.049MB/43.48MB
+ 20043066d3d5 Extracting 1 s
+ 3fadc669ef11 Downloading [==>                                                ]  2.097MB/43.48MB
+ 20043066d3d5 Pull complete 
+ 3fadc669ef11 Downloading [====>                                              ]  4.194MB/43.48MB
+ 3fadc669ef11 Downloading [=======>                                           ]  6.291MB/43.48MB
+ 3fadc669ef11 Downloading [==========>                                        ]  9.437MB/43.48MB
+ 3fadc669ef11 Downloading [=============>                                     ]  11.53MB/43.48MB
+ 3fadc669ef11 Downloading [==============>                                    ]  12.58MB/43.48MB
+ 3fadc669ef11 Downloading [================>                                  ]  14.68MB/43.48MB
+ 3fadc669ef11 Downloading [====================>                              ]  17.83MB/43.48MB
+ 3fadc669ef11 Downloading [=====================>                             ]  18.87MB/43.48MB
+ 3fadc669ef11 Downloading [===========================>                       ]  24.12MB/43.48MB
+ 3fadc669ef11 Downloading [==============================>                    ]  26.21MB/43.48MB
+ 3fadc669ef11 Downloading [=================================>                 ]  29.36MB/43.48MB
+ 3fadc669ef11 Downloading [=====================================>             ]  32.51MB/43.48MB
+ 3fadc669ef11 Downloading [=======================================>           ]   34.6MB/43.48MB
+ efa05c660812 Download complete 
+ d63c4408fdb7 Downloading [=========>                                         ]    4.1MB/21.31MB
+ 5e1c03b67a78 Download complete 
+ 3fadc669ef11 Downloading [==========================================>        ]   36.7MB/43.48MB
+ f4e7f62f4b80 Download complete 
+ 3fadc669ef11 Downloading [=============================================>     ]  39.85MB/43.48MB
+ d63c4408fdb7 Downloading [========================>                          ]  10.49MB/21.31MB
+ d63c4408fdb7 Downloading [====================================>              ]  15.73MB/21.31MB
+ d63c4408fdb7 Download complete 
+ 3fadc669ef11 Download complete 
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 7084ac8f4ab6 Extracting 1 s
+ 3fadc669ef11 Pull complete 
+ 7084ac8f4ab6 Extracting 1 s
+ 7084ac8f4ab6 Pull complete 
+ beb0d870d438 Pull complete 
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ 14e6209d5fa8 Pull complete 
+ d686b50ce172 Extracting 1 s
+ efa05c660812 Pull complete 
+ 5e1c03b67a78 Pull complete 
+ f4e7f62f4b80 Pull complete 
+ d63c4408fdb7 Pull complete 
+ d686b50ce172 Extracting 1 s
+ d686b50ce172 Extracting 1 s
+ d686b50ce172 Extracting 1 s
+ d686b50ce172 Extracting 1 s
+ d686b50ce172 Pull complete 
+ rabbitmq Pulled 
+#0 building with "default" instance using docker driver
+
+#1 [myapp internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.59kB done
+#1 DONE 0.0s
+
+#2 [myapp internal] load metadata for docker.io/library/node:20
+#2 DONE 0.4s
+
+#3 [myapp builder 1/7] FROM docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd
+#3 resolve docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd done
+#3 sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 3.33kB / 3.33kB 0.4s done
+#3 sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 1.25MB / 1.25MB 0.6s done
+#3 sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 48.41MB / 48.41MB 1.5s done
+#3 sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 48.48MB / 48.48MB 1.2s done
+#3 sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 64.40MB / 64.40MB 3.2s done
+#3 sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 24.04MB / 24.04MB 3.6s done
+#3 sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 211.48MB / 211.48MB 4.8s done
+#3 extracting sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 2.8s done
+#3 extracting sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 0.6s done
+#3 extracting sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 1.7s done
+#3 extracting sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 4.9s done
+#3 extracting sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 done
+#3 extracting sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 1.7s done
+#3 extracting sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 0.0s done
+#3 extracting sha256:b0dbcd2457bff2ff8c6867d1483766efd53d45d04956108e32b86eeb47a07217 done
+#3 DONE 14.6s
+
+#4 [myapp stage-2 2/8] WORKDIR /app
+#4 DONE 0.2s
+
+#5 [myapp internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [myapp deps 2/5] RUN apt-get update && apt-get install -y     python3     build-essential     make     g++     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#6 0.463 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#6 0.535 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#6 0.554 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#6 0.603 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8792 kB]
+#6 0.795 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#6 0.796 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [293 kB]
+#6 1.401 Fetched 9346 kB in 1s (9482 kB/s)
+#6 1.401 Reading package lists...
+#6 1.814 Reading package lists...
+#6 2.193 Building dependency tree...
+#6 2.303 Reading state information...
+#6 2.407 python3 is already the newest version (3.11.2-1+b1).
+#6 2.407 python3 set to manually installed.
+#6 2.407 make is already the newest version (4.3-4.1).
+#6 2.407 g++ is already the newest version (4:12.2.0-3).
+#6 2.407 The following NEW packages will be installed:
+#6 2.408   build-essential
+#6 2.447 0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+#6 2.447 Need to get 7704 B of archives.
+#6 2.447 After this operation, 20.5 kB of additional disk space will be used.
+#6 2.447 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#6 32.46 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#6 63.53 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#6 93.54 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#6 95.55 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#6 ...
+
+#7 [myapp internal] load build context
+#7 transferring context: 19.41MB 0.3s done
+#7 DONE 0.3s
+
+#8 [myapp stage-2 3/8] COPY package*.json ./
+#8 DONE 0.1s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#9 0.466 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#9 30.48 Ign:1 http://deb.debian.org/debian bookworm InRelease
+#9 30.49 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#9 30.50 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#9 ...
+
+#6 [myapp deps 2/5] RUN apt-get update && apt-get install -y     python3     build-essential     make     g++     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#6 125.6 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#6 129.6 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#6 129.7 debconf: delaying package configuration, since apt-utils is not installed
+#6 129.7 Fetched 7704 B in 2min 7s (60 B/s)
+#6 129.8 Selecting previously unselected package build-essential.
+#6 129.8 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 23258 files and directories currently installed.)
+#6 129.8 Preparing to unpack .../build-essential_12.9_amd64.deb ...
+#6 129.9 Unpacking build-essential (12.9) ...
+#6 129.9 Setting up build-essential (12.9) ...
+#6 DONE 129.9s
+
+#10 [myapp deps 3/5] WORKDIR /app
+#10 DONE 0.0s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#9 ...
+
+#11 [myapp deps 4/5] COPY package*.json ./
+#11 DONE 0.0s
+
+#12 [myapp deps 5/5] RUN npm ci --omit=dev
+#12 2.658 npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+#12 3.010 npm warn deprecated npmlog@6.0.2: This package is no longer supported.
+#12 3.531 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+#12 3.768 npm warn deprecated gauge@4.0.4: This package is no longer supported.
+#12 4.611 npm warn deprecated are-we-there-yet@3.0.1: This package is no longer supported.
+#12 4.868 npm warn deprecated @npmcli/move-file@1.1.2: This functionality has been moved to @npmcli/fs
+#12 5.424 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 5.531 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 5.620 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 9.061 
+#12 9.061 added 389 packages, and audited 390 packages in 9s
+#12 9.062 
+#12 9.063 70 packages are looking for funding
+#12 9.063   run `npm fund` for details
+#12 9.082 
+#12 9.082 12 vulnerabilities (1 low, 3 moderate, 8 high)
+#12 9.082 
+#12 9.082 To address issues that do not require attention, run:
+#12 9.082   npm audit fix
+#12 9.082 
+#12 9.082 To address all issues (including breaking changes), run:
+#12 9.082   npm audit fix --force
+#12 9.082 
+#12 9.082 Run `npm audit` for details.
+#12 9.085 npm notice
+#12 9.085 npm notice New major version of npm available! 10.8.2 -> 11.9.0
+#12 9.085 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.9.0
+#12 9.085 npm notice To update run: npm install -g npm@11.9.0
+#12 9.085 npm notice
+#12 DONE 9.3s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#9 ...
+
+#13 [myapp stage-2 3/8] COPY package*.json ./
+#13 CACHED
+
+#14 [myapp deps 4/5] COPY package*.json ./
+#14 CACHED
+
+#15 [myapp deps 5/5] RUN npm ci --omit=dev
+#15 CACHED
+
+#16 [myapp stage-2 4/8] COPY --from=deps /app/node_modules ./node_modules
+#16 CANCELED
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#9 ...
+
+#17 [myapp stage-2 4/8] COPY --from=deps /app/node_modules ./node_modules
+#17 DONE 1.9s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+time="2026-02-10T12:26:41+03:00" level=warning msg="/root/ser/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+#0 building with "default" instance using docker driver
+
+#1 [myapp internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.59kB done
+#1 DONE 0.0s
+
+#2 [myapp internal] load metadata for docker.io/library/node:20
+#2 DONE 0.9s
+
+#3 [myapp builder 1/7] FROM docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd
+#3 resolve docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd done
+#3 sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 3.33kB / 3.33kB 0.4s done
+#3 sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 1.25MB / 1.25MB 0.6s done
+#3 sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 48.41MB / 48.41MB 1.5s done
+#3 sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 48.48MB / 48.48MB 1.2s done
+#3 sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 64.40MB / 64.40MB 3.2s done
+#3 sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 24.04MB / 24.04MB 3.6s done
+#3 sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 211.48MB / 211.48MB 4.8s done
+#3 extracting sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 2.8s done
+#3 extracting sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 0.6s done
+#3 extracting sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 1.7s done
+#3 extracting sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 4.9s done
+#3 extracting sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 done
+#3 extracting sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 1.7s done
+#3 extracting sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 0.0s done
+#3 extracting sha256:b0dbcd2457bff2ff8c6867d1483766efd53d45d04956108e32b86eeb47a07217 done
+#3 DONE 14.6s
+
+#4 [myapp stage-2 2/8] WORKDIR /app
+#4 DONE 0.2s
+
+#5 [myapp deps 2/5] RUN apt-get update && apt-get install -y     python3     build-essential     make     g++     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#5 0.463 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#5 0.535 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#5 0.554 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#5 0.603 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8792 kB]
+#5 0.795 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#5 0.796 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [293 kB]
+#5 1.401 Fetched 9346 kB in 1s (9482 kB/s)
+#5 1.401 Reading package lists...
+#5 1.814 Reading package lists...
+#5 2.193 Building dependency tree...
+#5 2.303 Reading state information...
+#5 2.407 python3 is already the newest version (3.11.2-1+b1).
+#5 2.407 python3 set to manually installed.
+#5 2.407 make is already the newest version (4.3-4.1).
+#5 2.407 g++ is already the newest version (4:12.2.0-3).
+#5 2.407 The following NEW packages will be installed:
+#5 2.408   build-essential
+#5 2.447 0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+#5 2.447 Need to get 7704 B of archives.
+#5 2.447 After this operation, 20.5 kB of additional disk space will be used.
+#5 2.447 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 32.46 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 63.53 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 93.54 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 95.55 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 125.6 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 129.6 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 129.7 debconf: delaying package configuration, since apt-utils is not installed
+#5 129.7 Fetched 7704 B in 2min 7s (60 B/s)
+#5 129.8 Selecting previously unselected package build-essential.
+#5 129.8 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 23258 files and directories currently installed.)
+#5 129.8 Preparing to unpack .../build-essential_12.9_amd64.deb ...
+#5 129.9 Unpacking build-essential (12.9) ...
+#5 129.9 Setting up build-essential (12.9) ...
+#5 DONE 129.9s
+
+#6 [myapp deps 3/5] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [myapp internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [myapp internal] load build context
+#8 transferring context: 19.42MB 0.5s done
+#8 DONE 0.5s
+
+#9 [myapp stage-2 3/8] COPY package*.json ./
+#9 DONE 0.1s
+
+#10 [myapp deps 4/5] COPY package*.json ./
+#10 DONE 0.0s
+
+#11 [myapp deps 5/5] RUN npm ci --omit=dev
+#11 2.658 npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+#11 3.010 npm warn deprecated npmlog@6.0.2: This package is no longer supported.
+#11 3.531 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+#11 3.768 npm warn deprecated gauge@4.0.4: This package is no longer supported.
+#11 4.611 npm warn deprecated are-we-there-yet@3.0.1: This package is no longer supported.
+#11 4.868 npm warn deprecated @npmcli/move-file@1.1.2: This functionality has been moved to @npmcli/fs
+#11 5.424 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#11 5.531 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#11 5.620 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#11 9.061 
+#11 9.061 added 389 packages, and audited 390 packages in 9s
+#11 9.062 
+#11 9.063 70 packages are looking for funding
+#11 9.063   run `npm fund` for details
+#11 9.082 
+#11 9.082 12 vulnerabilities (1 low, 3 moderate, 8 high)
+#11 9.082 
+#11 9.082 To address issues that do not require attention, run:
+#11 9.082   npm audit fix
+#11 9.082 
+#11 9.082 To address all issues (including breaking changes), run:
+#11 9.082   npm audit fix --force
+#11 9.082 
+#11 9.082 Run `npm audit` for details.
+#11 9.085 npm notice
+#11 9.085 npm notice New major version of npm available! 10.8.2 -> 11.9.0
+#11 9.085 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.9.0
+#11 9.085 npm notice To update run: npm install -g npm@11.9.0
+#11 9.085 npm notice
+#11 DONE 9.3s
+
+#12 [myapp stage-2 4/8] COPY --from=deps /app/node_modules ./node_modules
+#12 DONE 1.9s
+
+#13 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#13 0.466 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#13 30.48 Ign:1 http://deb.debian.org/debian bookworm InRelease
+#13 30.49 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#13 30.50 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+time="2026-02-10T12:27:22+03:00" level=warning msg="/root/ser/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ rabbitmq Pulling 
+ d686b50ce172 Pulling fs layer 
+ 20043066d3d5 Pulling fs layer 
+ 3fadc669ef11 Pulling fs layer 
+ 7084ac8f4ab6 Pulling fs layer 
+ beb0d870d438 Pulling fs layer 
+ d63c4408fdb7 Pulling fs layer 
+ efa05c660812 Pulling fs layer 
+ f4e7f62f4b80 Pulling fs layer 
+ 5e1c03b67a78 Pulling fs layer 
+ 14e6209d5fa8 Pulling fs layer 
+ 14e6209d5fa8 Download complete 
+ d686b50ce172 Downloading [=========================>                         ]  6.291MB/12.47MB
+ 3fadc669ef11 Downloading [====>                                              ]  4.194MB/43.48MB
+ d686b50ce172 Downloading [==============================================>    ]  11.53MB/12.47MB
+ d686b50ce172 Download complete 
+ 3fadc669ef11 Downloading [===============>                                   ]  13.63MB/43.48MB
+ f4e7f62f4b80 Download complete 
+ 3fadc669ef11 Downloading [=========================>                         ]  22.02MB/43.48MB
+ 7084ac8f4ab6 Downloading [==============>                                    ]  2.097MB/7.468MB
+ 3fadc669ef11 Downloading [=========================>                         ]  22.02MB/43.48MB
+ 7084ac8f4ab6 Downloading [=====================>                             ]  3.146MB/7.468MB
+ 20043066d3d5 Downloading [===>                                               ]  2.097MB/29.72MB
+ 20043066d3d5 Downloading [==========>                                        ]  6.291MB/29.72MB
+ 3fadc669ef11 Downloading [==============================>                    ]  26.21MB/43.48MB
+ 7084ac8f4ab6 Downloading [==================================================>]  7.468MB/7.468MB
+ 20043066d3d5 Downloading [===================>                               ]  11.53MB/29.72MB
+ 3fadc669ef11 Downloading [======================================>            ]  33.55MB/43.48MB
+ 7084ac8f4ab6 Download complete 
+ 20043066d3d5 Downloading [==========================>                        ]  15.73MB/29.72MB
+ 3fadc669ef11 Downloading [============================================>      ]   38.8MB/43.48MB
+ 3fadc669ef11 Downloading [==================================================>]  43.48MB/43.48MB
+ d63c4408fdb7 Downloading [====>                                              ]  2.097MB/21.31MB
+ 20043066d3d5 Downloading [=================================>                 ]  19.92MB/29.72MB
+ 20043066d3d5 Downloading [==========================================>        ]  25.17MB/29.72MB
+ 3fadc669ef11 Download complete 
+ d63c4408fdb7 Downloading [==========>                                        ]  4.547MB/21.31MB
+ d63c4408fdb7 Downloading [===================>                               ]  8.389MB/21.31MB
+ beb0d870d438 Download complete 
+ 20043066d3d5 Downloading [==================================================>]  29.72MB/29.72MB
+ 20043066d3d5 Download complete 
+ d63c4408fdb7 Downloading [=============================>                     ]  12.58MB/21.31MB
+ 20043066d3d5 Extracting 1 s
+ 5e1c03b67a78 Download complete 
+ d63c4408fdb7 Downloading [==============================================>    ]  19.92MB/21.31MB
+ efa05c660812 Download complete 
+ 20043066d3d5 Extracting 1 s
+ d63c4408fdb7 Download complete 
+ 20043066d3d5 Extracting 1 s
+ 20043066d3d5 Extracting 1 s
+ 20043066d3d5 Extracting 1 s
+ 20043066d3d5 Extracting 1 s
+ 20043066d3d5 Extracting 1 s
+ 20043066d3d5 Extracting 1 s
+ 20043066d3d5 Pull complete 
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 3fadc669ef11 Extracting 1 s
+ 7084ac8f4ab6 Extracting 1 s
+ 3fadc669ef11 Pull complete 
+ 7084ac8f4ab6 Extracting 1 s
+ 7084ac8f4ab6 Pull complete 
+ beb0d870d438 Pull complete 
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ d63c4408fdb7 Extracting 1 s
+ 14e6209d5fa8 Pull complete 
+ d686b50ce172 Extracting 1 s
+ f4e7f62f4b80 Pull complete 
+ 5e1c03b67a78 Pull complete 
+ efa05c660812 Pull complete 
+ d63c4408fdb7 Pull complete 
+ d686b50ce172 Extracting 1 s
+ d686b50ce172 Extracting 1 s
+ d686b50ce172 Extracting 1 s
+ d686b50ce172 Pull complete 
+ rabbitmq Pulled 
+#0 building with "default" instance using docker driver
+
+#1 [myapp internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.59kB done
+#1 DONE 0.0s
+
+#2 [myapp internal] load metadata for docker.io/library/node:20
+#2 DONE 1.0s
+
+#3 [myapp builder 1/7] FROM docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd
+#3 resolve docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd done
+#3 sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 3.33kB / 3.33kB 0.4s done
+#3 sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 1.25MB / 1.25MB 0.6s done
+#3 sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 48.41MB / 48.41MB 1.5s done
+#3 sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 48.48MB / 48.48MB 1.2s done
+#3 sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 64.40MB / 64.40MB 3.2s done
+#3 sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 24.04MB / 24.04MB 3.6s done
+#3 sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 211.48MB / 211.48MB 4.8s done
+#3 extracting sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 2.8s done
+#3 extracting sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 0.6s done
+#3 extracting sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 1.7s done
+#3 extracting sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 4.9s done
+#3 extracting sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 done
+#3 extracting sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 1.7s done
+#3 extracting sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 0.0s done
+#3 extracting sha256:b0dbcd2457bff2ff8c6867d1483766efd53d45d04956108e32b86eeb47a07217 done
+#3 DONE 14.6s
+
+#4 [myapp stage-2 2/8] WORKDIR /app
+#4 DONE 0.2s
+
+#5 [myapp deps 2/5] RUN apt-get update && apt-get install -y     python3     build-essential     make     g++     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#5 0.463 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#5 0.535 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#5 0.554 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#5 0.603 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8792 kB]
+#5 0.795 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#5 0.796 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [293 kB]
+#5 1.401 Fetched 9346 kB in 1s (9482 kB/s)
+#5 1.401 Reading package lists...
+#5 1.814 Reading package lists...
+#5 2.193 Building dependency tree...
+#5 2.303 Reading state information...
+#5 2.407 python3 is already the newest version (3.11.2-1+b1).
+#5 2.407 python3 set to manually installed.
+#5 2.407 make is already the newest version (4.3-4.1).
+#5 2.407 g++ is already the newest version (4:12.2.0-3).
+#5 2.407 The following NEW packages will be installed:
+#5 2.408   build-essential
+#5 2.447 0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+#5 2.447 Need to get 7704 B of archives.
+#5 2.447 After this operation, 20.5 kB of additional disk space will be used.
+#5 2.447 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 32.46 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 63.53 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 93.54 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 95.55 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 125.6 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 129.6 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 129.7 debconf: delaying package configuration, since apt-utils is not installed
+#5 129.7 Fetched 7704 B in 2min 7s (60 B/s)
+#5 129.8 Selecting previously unselected package build-essential.
+#5 129.8 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 23258 files and directories currently installed.)
+#5 129.8 Preparing to unpack .../build-essential_12.9_amd64.deb ...
+#5 129.9 Unpacking build-essential (12.9) ...
+#5 129.9 Setting up build-essential (12.9) ...
+#5 DONE 129.9s
+
+#6 [myapp deps 3/5] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [myapp internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [myapp internal] load build context
+#8 transferring context: 19.43MB 0.3s done
+#8 DONE 0.3s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#9 0.466 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#9 30.48 Ign:1 http://deb.debian.org/debian bookworm InRelease
+#9 30.49 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#9 30.50 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#9 ...
+
+#10 [myapp stage-2 3/8] COPY package*.json ./
+#10 DONE 0.1s
+
+#11 [myapp deps 4/5] COPY package*.json ./
+#11 DONE 0.0s
+
+#12 [myapp deps 5/5] RUN npm ci --omit=dev
+#12 2.658 npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+#12 3.010 npm warn deprecated npmlog@6.0.2: This package is no longer supported.
+#12 3.531 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+#12 3.768 npm warn deprecated gauge@4.0.4: This package is no longer supported.
+#12 4.611 npm warn deprecated are-we-there-yet@3.0.1: This package is no longer supported.
+#12 4.868 npm warn deprecated @npmcli/move-file@1.1.2: This functionality has been moved to @npmcli/fs
+#12 5.424 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 5.531 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 5.620 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 9.061 
+#12 9.061 added 389 packages, and audited 390 packages in 9s
+#12 9.062 
+#12 9.063 70 packages are looking for funding
+#12 9.063   run `npm fund` for details
+#12 9.082 
+#12 9.082 12 vulnerabilities (1 low, 3 moderate, 8 high)
+#12 9.082 
+#12 9.082 To address issues that do not require attention, run:
+#12 9.082   npm audit fix
+#12 9.082 
+#12 9.082 To address all issues (including breaking changes), run:
+#12 9.082   npm audit fix --force
+#12 9.082 
+#12 9.082 Run `npm audit` for details.
+#12 9.085 npm notice
+#12 9.085 npm notice New major version of npm available! 10.8.2 -> 11.9.0
+#12 9.085 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.9.0
+#12 9.085 npm notice To update run: npm install -g npm@11.9.0
+#12 9.085 npm notice
+#12 DONE 9.3s
+
+#13 [myapp stage-2 4/8] COPY --from=deps /app/node_modules ./node_modules
+#13 DONE 1.9s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+time="2026-02-10T12:29:02+03:00" level=warning msg="/root/ser/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+#0 building with "default" instance using docker driver
+
+#1 [myapp internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.59kB done
+#1 DONE 0.0s
+
+#2 [myapp internal] load metadata for docker.io/library/node:20
+#2 DONE 0.5s
+
+#3 [myapp builder 1/7] FROM docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd
+#3 resolve docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd done
+#3 sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 3.33kB / 3.33kB 0.4s done
+#3 sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 1.25MB / 1.25MB 0.6s done
+#3 sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 48.41MB / 48.41MB 1.5s done
+#3 sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 48.48MB / 48.48MB 1.2s done
+#3 sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 64.40MB / 64.40MB 3.2s done
+#3 sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 24.04MB / 24.04MB 3.6s done
+#3 sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 211.48MB / 211.48MB 4.8s done
+#3 extracting sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 2.8s done
+#3 extracting sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 0.6s done
+#3 extracting sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 1.7s done
+#3 extracting sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 4.9s done
+#3 extracting sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 done
+#3 extracting sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 1.7s done
+#3 extracting sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 0.0s done
+#3 extracting sha256:b0dbcd2457bff2ff8c6867d1483766efd53d45d04956108e32b86eeb47a07217 done
+#3 DONE 14.6s
+
+#4 [myapp stage-2 2/8] WORKDIR /app
+#4 DONE 0.2s
+
+#5 [myapp deps 2/5] RUN apt-get update && apt-get install -y     python3     build-essential     make     g++     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#5 0.463 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#5 0.535 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#5 0.554 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#5 0.603 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8792 kB]
+#5 0.795 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#5 0.796 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [293 kB]
+#5 1.401 Fetched 9346 kB in 1s (9482 kB/s)
+#5 1.401 Reading package lists...
+#5 1.814 Reading package lists...
+#5 2.193 Building dependency tree...
+#5 2.303 Reading state information...
+#5 2.407 python3 is already the newest version (3.11.2-1+b1).
+#5 2.407 python3 set to manually installed.
+#5 2.407 make is already the newest version (4.3-4.1).
+#5 2.407 g++ is already the newest version (4:12.2.0-3).
+#5 2.407 The following NEW packages will be installed:
+#5 2.408   build-essential
+#5 2.447 0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+#5 2.447 Need to get 7704 B of archives.
+#5 2.447 After this operation, 20.5 kB of additional disk space will be used.
+#5 2.447 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 32.46 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 63.53 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 93.54 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 95.55 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 125.6 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 129.6 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 129.7 debconf: delaying package configuration, since apt-utils is not installed
+#5 129.7 Fetched 7704 B in 2min 7s (60 B/s)
+#5 129.8 Selecting previously unselected package build-essential.
+#5 129.8 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 23258 files and directories currently installed.)
+#5 129.8 Preparing to unpack .../build-essential_12.9_amd64.deb ...
+#5 129.9 Unpacking build-essential (12.9) ...
+#5 129.9 Setting up build-essential (12.9) ...
+#5 DONE 129.9s
+
+#6 [myapp deps 3/5] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [myapp internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [myapp internal] load build context
+#8 transferring context: 19.44MB 0.3s done
+#8 DONE 0.3s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#9 0.466 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#9 30.48 Ign:1 http://deb.debian.org/debian bookworm InRelease
+#9 30.49 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#9 30.50 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#9 ...
+
+#10 [myapp stage-2 3/8] COPY package*.json ./
+#10 DONE 0.1s
+
+#11 [myapp deps 4/5] COPY package*.json ./
+#11 DONE 0.0s
+
+#12 [myapp deps 5/5] RUN npm ci --omit=dev
+#12 2.658 npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+#12 3.010 npm warn deprecated npmlog@6.0.2: This package is no longer supported.
+#12 3.531 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+#12 3.768 npm warn deprecated gauge@4.0.4: This package is no longer supported.
+#12 4.611 npm warn deprecated are-we-there-yet@3.0.1: This package is no longer supported.
+#12 4.868 npm warn deprecated @npmcli/move-file@1.1.2: This functionality has been moved to @npmcli/fs
+#12 5.424 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 5.531 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 5.620 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 9.061 
+#12 9.061 added 389 packages, and audited 390 packages in 9s
+#12 9.062 
+#12 9.063 70 packages are looking for funding
+#12 9.063   run `npm fund` for details
+#12 9.082 
+#12 9.082 12 vulnerabilities (1 low, 3 moderate, 8 high)
+#12 9.082 
+#12 9.082 To address issues that do not require attention, run:
+#12 9.082   npm audit fix
+#12 9.082 
+#12 9.082 To address all issues (including breaking changes), run:
+#12 9.082   npm audit fix --force
+#12 9.082 
+#12 9.082 Run `npm audit` for details.
+#12 9.085 npm notice
+#12 9.085 npm notice New major version of npm available! 10.8.2 -> 11.9.0
+#12 9.085 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.9.0
+#12 9.085 npm notice To update run: npm install -g npm@11.9.0
+#12 9.085 npm notice
+#12 DONE 9.3s
+
+#13 [myapp stage-2 4/8] COPY --from=deps /app/node_modules ./node_modules
+#13 DONE 1.9s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+time="2026-02-10T12:29:21+03:00" level=warning msg="/root/ser/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+#0 building with "default" instance using docker driver
+
+#1 [myapp internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.59kB done
+#1 DONE 0.0s
+
+#2 [myapp internal] load metadata for docker.io/library/node:20
+#2 DONE 0.2s
+
+#3 [myapp builder 1/7] FROM docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd
+#3 resolve docker.io/library/node:20@sha256:94a5714e6b243bf37a1767e637996302fadd9443327f5bdbf0179758fe70cacd done
+#3 sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 3.33kB / 3.33kB 0.4s done
+#3 sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 1.25MB / 1.25MB 0.6s done
+#3 sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 48.41MB / 48.41MB 1.5s done
+#3 sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 48.48MB / 48.48MB 1.2s done
+#3 sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 64.40MB / 64.40MB 3.2s done
+#3 sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 24.04MB / 24.04MB 3.6s done
+#3 sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 211.48MB / 211.48MB 4.8s done
+#3 extracting sha256:6bc9f599b3efabc64230fd3b969d7654fcd6c6c98ad7cf7470093fe85274a7fc 2.8s done
+#3 extracting sha256:89edcaae7ec479668d9bf0891145726173a305c809a8c4165723ceaf15b5a05f 0.6s done
+#3 extracting sha256:bbceb003542957cee7df7b79249eaf0a71d21c5203d086969b565fb6dec85d86 1.7s done
+#3 extracting sha256:6dc8224e38b60eab6eeca2f231116d0a569bbe1e6c566947cbcba7ce45fd5451 4.9s done
+#3 extracting sha256:55e17c71f6d6fe9ebcaba4ce5405fa810e78a8ade67d3b7532750f8e687645c8 done
+#3 extracting sha256:c68898eb6051e2e662e29c24bc1b3f30f19db423ecab24868cf8f1fea5a6ba35 1.7s done
+#3 extracting sha256:862f155b9bd2d97c5aea3555ec1ad39f4f8d7d4d95973ec1dfb578f1c08112a0 0.0s done
+#3 extracting sha256:b0dbcd2457bff2ff8c6867d1483766efd53d45d04956108e32b86eeb47a07217 done
+#3 DONE 14.6s
+
+#4 [myapp stage-2 2/8] WORKDIR /app
+#4 DONE 0.2s
+
+#5 [myapp deps 2/5] RUN apt-get update && apt-get install -y     python3     build-essential     make     g++     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#5 0.463 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#5 0.535 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#5 0.554 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#5 0.603 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8792 kB]
+#5 0.795 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#5 0.796 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [293 kB]
+#5 1.401 Fetched 9346 kB in 1s (9482 kB/s)
+#5 1.401 Reading package lists...
+#5 1.814 Reading package lists...
+#5 2.193 Building dependency tree...
+#5 2.303 Reading state information...
+#5 2.407 python3 is already the newest version (3.11.2-1+b1).
+#5 2.407 python3 set to manually installed.
+#5 2.407 make is already the newest version (4.3-4.1).
+#5 2.407 g++ is already the newest version (4:12.2.0-3).
+#5 2.407 The following NEW packages will be installed:
+#5 2.408   build-essential
+#5 2.447 0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+#5 2.447 Need to get 7704 B of archives.
+#5 2.447 After this operation, 20.5 kB of additional disk space will be used.
+#5 2.447 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 32.46 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 63.53 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 93.54 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 95.55 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 125.6 Ign:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9
+#5 129.6 Get:1 http://deb.debian.org/debian bookworm/main amd64 build-essential amd64 12.9 [7704 B]
+#5 129.7 debconf: delaying package configuration, since apt-utils is not installed
+#5 129.7 Fetched 7704 B in 2min 7s (60 B/s)
+#5 129.8 Selecting previously unselected package build-essential.
+#5 129.8 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 23258 files and directories currently installed.)
+#5 129.8 Preparing to unpack .../build-essential_12.9_amd64.deb ...
+#5 129.9 Unpacking build-essential (12.9) ...
+#5 129.9 Setting up build-essential (12.9) ...
+#5 DONE 129.9s
+
+#6 [myapp deps 3/5] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [myapp internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [myapp internal] load build context
+#8 transferring context: 19.45MB 0.3s done
+#8 DONE 0.3s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#9 0.466 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#9 30.48 Ign:1 http://deb.debian.org/debian bookworm InRelease
+#9 30.49 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#9 30.50 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+#9 ...
+
+#10 [myapp stage-2 3/8] COPY package*.json ./
+#10 DONE 0.1s
+
+#11 [myapp deps 4/5] COPY package*.json ./
+#11 DONE 0.0s
+
+#12 [myapp deps 5/5] RUN npm ci --omit=dev
+#12 2.658 npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+#12 3.010 npm warn deprecated npmlog@6.0.2: This package is no longer supported.
+#12 3.531 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+#12 3.768 npm warn deprecated gauge@4.0.4: This package is no longer supported.
+#12 4.611 npm warn deprecated are-we-there-yet@3.0.1: This package is no longer supported.
+#12 4.868 npm warn deprecated @npmcli/move-file@1.1.2: This functionality has been moved to @npmcli/fs
+#12 5.424 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 5.531 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 5.620 npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+#12 9.061 
+#12 9.061 added 389 packages, and audited 390 packages in 9s
+#12 9.062 
+#12 9.063 70 packages are looking for funding
+#12 9.063   run `npm fund` for details
+#12 9.082 
+#12 9.082 12 vulnerabilities (1 low, 3 moderate, 8 high)
+#12 9.082 
+#12 9.082 To address issues that do not require attention, run:
+#12 9.082   npm audit fix
+#12 9.082 
+#12 9.082 To address all issues (including breaking changes), run:
+#12 9.082   npm audit fix --force
+#12 9.082 
+#12 9.082 Run `npm audit` for details.
+#12 9.085 npm notice
+#12 9.085 npm notice New major version of npm available! 10.8.2 -> 11.9.0
+#12 9.085 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.9.0
+#12 9.085 npm notice To update run: npm install -g npm@11.9.0
+#12 9.085 npm notice
+#12 DONE 9.3s
+
+#13 [myapp stage-2 4/8] COPY --from=deps /app/node_modules ./node_modules
+#13 DONE 1.9s
+
+#9 [myapp builder 2/7] RUN apt-get update && apt-get install -y     python3     python3-pip     build-essential     make     g++     git     bash     && rm -rf /var/lib/apt/lists/*     && ln -sf python3 /usr/bin/python
+#9 CANCELED
+canceled
