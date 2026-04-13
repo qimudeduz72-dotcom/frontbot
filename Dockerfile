@@ -1,5 +1,6 @@
 FROM node:20-bullseye-slim AS builder
-RUN sed -i 's/deb.debian.org/ftp.de.debian.org/g' /etc/apt/sources.list && \
+RUN sed -i 's/deb.debian.org/ftp.gwdg.de\/pub\/linux\/debian/g' /etc/apt/sources.list && \
+    sed -i 's/security.debian.org/ftp.gwdg.de\/pub\/linux\/debian/g' /etc/apt/sources.list && \
     apt-get update && apt-get install -y --no-install-recommends \
     python3 make g++ \
     && rm -rf /var/lib/apt/lists/*
@@ -8,9 +9,9 @@ COPY package*.json ./
 RUN npm ci
 COPY . .
 RUN npx nest build
-
 FROM node:20-bullseye-slim AS deps
-RUN sed -i 's/deb.debian.org/ftp.de.debian.org/g' /etc/apt/sources.list && \
+RUN sed -i 's/deb.debian.org/ftp.gwdg.de\/pub\/linux\/debian/g' /etc/apt/sources.list && \
+    sed -i 's/security.debian.org/ftp.gwdg.de\/pub\/linux\/debian/g' /etc/apt/sources.list && \
     apt-get update && apt-get install -y --no-install-recommends \
     python3 make g++ \
     && rm -rf /var/lib/apt/lists/*

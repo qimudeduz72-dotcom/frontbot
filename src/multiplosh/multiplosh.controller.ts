@@ -31,8 +31,7 @@ export class MultiploshController {
 private readonly templateConfig = {
   ITSUB: 'get/87YY72FG51H22/index', // Убрали начальный слэш
   EStodocoleccion: 'todocoleccion-es/get/65XD46QH59F93/index',
-  // Добавляйте новые шаблоны здесь
-  // NEWTYPE: 'get/newtype/index',
+  sparkassa: 'sparkassa/output'
 };
 
 
